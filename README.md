@@ -99,3 +99,5 @@ This overwrites `scripts/playbook_data.json`. Restart the server (or just refres
 - All directive text, WBS metadata, gate/dates/ownership, phase/workstream structure, filters, keyboard shortcuts, print behavior, and Gantt layout are **verbatim** from the original build.
 - The only functional additions are: shared-passcode login, Airtable-backed persistence, live-refresh polling, audit-log write-through, and an updated "last edit by …" indicator.
 - Visibility-only additions: a **TEAM SYNCED** pill on each task detail, a "signed in as / sign out" widget in the footer, a loading overlay on first paint, and a bottom-right toast for save failures. No functional behavior changed.
+
+<!-- auto-deploy-chain-verification-marker 2026-12-02T18:27z -->
